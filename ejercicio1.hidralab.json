@@ -1,0 +1,27 @@
+{
+  "version": 5,
+  "return_actuator": "Pilotaje neumático",
+  "parameters": {
+    "medium": "Aire",
+    "kind": "Doble efecto",
+    "pressure": 6.0,
+    "diameter": 40.0,
+    "rod": 16.0,
+    "stroke": 100.0,
+    "flow": 6.0,
+    "load": 200.0
+  },
+  "regulator": "Sin regulador",
+  "opening": "100",
+  "logic": "Sin lógica",
+  "actuator": "Pulsador",
+  "symbol_x": 125,
+  "valve": "4/2",
+  "connections": {
+    "Fuente": "P",
+    "Cámara posterior": "A",
+    "Cámara del vástago": "B",
+    "Escape / depósito": "R",
+    "Segundo escape": "—"
+  }
+}

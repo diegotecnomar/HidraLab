@@ -1,0 +1,32 @@
+"""Tema de HidraLab inspirado en TajoLabXXV."""
+from tkinter import ttk
+
+
+def aplicar_tema(root):
+    root.configure(background='#292c32')
+    root.option_add('*TCombobox*Listbox.background', '#29313e')
+    root.option_add('*TCombobox*Listbox.foreground', '#e5eaf1')
+    root.option_add('*TCombobox*Listbox.selectBackground', '#355c89')
+    style = ttk.Style(root)
+    style.theme_use('clam')
+    style.configure('.', background='#292c32', foreground='#dbe2eb', font=('Arial', 10))
+    style.configure('TFrame', background='#292c32')
+    style.configure('TLabel', background='#292c32', foreground='#dbe2eb')
+    style.configure('TButton', background='#353b45', foreground='#e1e7ef', bordercolor='#505968', padding=(7, 5))
+    style.map('TButton', background=[('pressed', '#244d7a'), ('active', '#40516a'), ('disabled', '#30353e')], foreground=[('disabled', '#818997')])
+    style.configure('Herramienta.TButton', background='#252931', foreground='#e1e7ef', borderwidth=0, padding=(9, 3))
+    style.map('Herramienta.TButton', background=[('pressed', '#264d78'), ('active', '#35465e')])
+    style.configure('Simulacion.TButton', background='#35465e', foreground='#e1e7ef', borderwidth=0, padding=(5, 3))
+    style.map('Simulacion.TButton', background=[('pressed', '#244d7a'), ('active', '#405a78')])
+    style.configure('ModoActivo.TButton', background='#1768a6', foreground='#ffffff', borderwidth=0, padding=(5, 3))
+    style.map('ModoActivo.TButton', background=[('pressed', '#145689'), ('active', '#217dbd')])
+    style.configure('Senal.TButton', background='#353b45', foreground='#e1e7ef', padding=(12, 8), font=('Arial', 10, 'bold'))
+    style.map('Senal.TButton', background=[('active', '#405a78')])
+    style.configure('SenalActiva.TButton', background='#217b51', foreground='#ffffff', padding=(12, 8), font=('Arial', 10, 'bold'))
+    style.map('SenalActiva.TButton', background=[('active', '#2a9966')])
+    style.configure('TEntry', fieldbackground='#222730', foreground='#e5eaf1', bordercolor='#515c6d', insertcolor='#e5eaf1', padding=4)
+    style.configure('TCombobox', fieldbackground='#222730', background='#353b45', foreground='#e5eaf1', arrowcolor='#e5eaf1', bordercolor='#515c6d', padding=3)
+    style.map('TCombobox', fieldbackground=[('readonly', '#222730')], foreground=[('readonly', '#e5eaf1')], background=[('active', '#40516a')])
+    style.configure('TCheckbutton', background='#292c32', foreground='#dbe2eb')
+    style.map('TCheckbutton', background=[('active', '#292c32')])
+    style.configure('TPanedwindow', background='#343c47')
